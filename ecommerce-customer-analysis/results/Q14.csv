@@ -1,0 +1,9 @@
+category,segment,completed_orders,revenue
+Books,Consumer,61,518869.00
+Books,Business,47,451856.00
+Electronics,Business,52,588982.00
+Electronics,Consumer,62,559201.00
+Fashion,Business,65,699822.00
+Fashion,Consumer,69,647359.00
+Home,Consumer,66,584819.00
+Home,Business,43,432031.00

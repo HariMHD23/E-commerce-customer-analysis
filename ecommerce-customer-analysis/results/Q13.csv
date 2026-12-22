@@ -1,0 +1,11 @@
+revenue_rank,customerid,city,segment,completed_orders,revenue,pct_of_total_revenue
+1,32,Coimbatore,Consumer,7,128604.00,2.87
+2,125,Bengaluru,Consumer,7,99005.00,2.21
+3,41,Chennai,Consumer,9,91531.00,2.04
+4,122,Bengaluru,Consumer,11,78727.00,1.76
+5,147,Bengaluru,Business,4,75790.00,1.69
+6,117,Coimbatore,Business,7,75317.00,1.68
+7,109,Salem,Business,4,74326.00,1.66
+8,11,Coimbatore,Business,5,68369.00,1.53
+9,87,Salem,Consumer,6,68183.00,1.52
+10,53,Bengaluru,Business,4,66848.00,1.49
